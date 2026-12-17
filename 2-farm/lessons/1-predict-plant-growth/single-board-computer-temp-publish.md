@@ -37,7 +37,7 @@ Program the device to publish the temperature data.
 
 1. The temperature value doesn't need to be read very often - it won't change much in a short space of time, so set the `time.sleep` to 10 minutes:
 
-    ```cpp
+    ```python
     time.sleep(10 * 60);
     ```
 
