@@ -97,6 +97,20 @@ For example, this SSML defines a request to convert the text "Your 3 minute 5 se
 </speak>
 ```
 
+You can also control pauses in spoken feedback using the `<break>` element. For example, adding `<break time="500ms"/>` between two sentences tells the speech service to pause for half a second before continuing.
+
+```xml
+<speak version="1.0" xml:lang="en-GB">
+    <voice xml:lang="en-GB" name="en-GB-MiaNeural">
+        Your timer has been set.
+        <break time="500ms"/>
+        You can start now.
+    </voice>
+</speak>
+```
+
+The `time` attribute specifies how long the pause should last.
+
 > 💁 Most text to speech systems have multiple voices for different languages, with relevant accents such as a British English voice with an English accent and a New Zealand English voice with a New Zealand accent.
 
 ### Task - convert text to speech
