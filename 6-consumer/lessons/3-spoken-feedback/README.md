@@ -100,7 +100,9 @@ For example, this SSML defines a request to convert the text "Your 3 minute 5 se
 You can also control pauses in spoken feedback using the `<break>` element. For example, adding `<break time="500ms"/>` between two sentences tells the speech service to pause for half a second before continuing.
 
 ```xml
-<speak version="1.0" xml:lang="en-GB">
+<speak version="1.0"
+       xmlns="http://www.w3.org/2001/10/synthesis"
+       xml:lang="en-GB">
     <voice xml:lang="en-GB" name="en-GB-MiaNeural">
         Your timer has been set.
         <break time="500ms"/>
