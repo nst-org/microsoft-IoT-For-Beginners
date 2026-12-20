@@ -122,7 +122,7 @@ In the image shown above, the bounding boxes have a small overlap. If this overl
         return Polygon([(scale_left, scale_top), (scale_right, scale_top), (scale_right, scale_bottom), (scale_left, scale_bottom)])
     ```
 
-    This creates a polygon using the bounding box of a prediction.
+    This creates a polygon using the bounding box of a prediction. Because the bounding box values are already normalized from 0 to 1, overlap areas are compared as fractions without multiplying by image width and height in pixels (unlike the Pillow drawing step earlier).
 
 1. The logic for removing overlapping objects involves comparing all bounding boxes and if any pairs of predictions have bounding boxes that overlap more than the threshold, delete one of the predictions. To compare all the predictions, you compare prediction 1 with 2, 3, 4, etc., then 2 with 3, 4, etc. The following code does this:
 
